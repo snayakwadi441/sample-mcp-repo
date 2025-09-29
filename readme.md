@@ -1,0 +1,1 @@
+This is sample readme in sample mcp server setup to github
